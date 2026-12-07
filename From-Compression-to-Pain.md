@@ -120,3 +120,5 @@ Third, the AI might learn to avoid failure rather than learn from it. If every f
 Fourth, the size of the auto-loaded layer is hard to get right. Too small, and important lessons don't make it in. Too large, and wrong lessons are carried into every session. Loading one lesson per session is my current choice, and it may be too few.
 
 Even if all four of these turn out to be real problems, the pieces themselves are usable today: a persistent record of failures, acceptance that can't be edited afterwards, and lessons written as "why I thought it would work" versus "what actually happened." They apply to weekly reports, meeting booking, expenses, and email right now. They cost little to keep. If I'm wrong, the worst outcome is that you kept some extra notes on your corrections.
+
+How those criteria come out of pain, what they protect, and when they should be put down, I wrote in the next essay, [From Pain to Air: A Further Layer of AI Memory](./From-Pain-to-Air.md).
